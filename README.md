@@ -1,30 +1,58 @@
-# Lam Le
+<p align="center">
+  <img src="assets/hero.png" alt="Lam Le, Analytics Engineer (target) in Sydney" width="100%" />
+</p>
 
-Analytics Engineer (target) in Sydney. Previously a Data Analyst at a crypto exchange and a SaaS company.
+<img src="assets/about.png" alt="01 About" width="100%" />
 
-[LinkedIn](https://www.linkedin.com/in/lamle2507/) · [Portfolio](https://lehuukimlam.github.io/)
+<p align="center">
+  <b>I came to data from finance and economics,</b><br/>
+  after winning a case competition and being asked to join a crypto exchange as a BI analyst.
+</p>
 
-## About me
+<p align="center">
+  Analytics Engineer (target) in Sydney. Dual Masters in Business Analytics and Project Management at UOW.<br/>
+  Working through SQL, data modelling, and dbt.
+</p>
 
-I came to data from finance and economics, after winning a case competition and being asked to join a crypto exchange as a BI analyst. I want a full-time data role in Australia, and I'm learning toward Analytics Engineer.
+<p align="center">
+  <img src="assets/about-stats.png" alt="87% less reporting time, AUD 18m daily futures volume, CCBA certified" width="100%" />
+</p>
 
-Right now I'm studying Dual Masters in Business Analytics and Project Management at the University of Wollongong, and working through SQL, data modelling, and dbt.
+<p align="center">
+  <a href="https://www.linkedin.com/in/lamle2507/">
+    <img src="https://img.shields.io/badge/LinkedIn-Profile-111111?style=for-the-badge&logo=linkedin&logoColor=3884FF" alt="LinkedIn" />
+  </a>
+  <a href="https://lehuukimlam.github.io/">
+    <img src="https://img.shields.io/badge/Portfolio-Website-111111?style=for-the-badge&logo=googlechrome&logoColor=3884FF" alt="Portfolio" />
+  </a>
+</p>
 
-## Experience
+<img src="assets/experience.png" alt="02 Experience" width="100%" />
 
-| When | Where | Role |
-| --- | --- | --- |
-| Mar 2026 – Aug 2026 | SalesMindAI | Data Analyst |
-| Nov 2024 – Aug 2025 | Nami Exchange | Data Analyst |
+<p align="center">
+  <img src="assets/salesmind.png" alt="SalesMindAI, Data Analyst, Mar 2026 to Aug 2026. Seeing how far AI agents and automation have come, it feels like anything is possible." width="100%" />
+</p>
 
-## Projects
+<p align="center">
+  <img src="assets/nami.png" alt="Nami Exchange, Data Analyst, Nov 2024 to Aug 2025. Studying the market mindset taught me to speak data to the whole startup: growth, communication, and partnerships." width="100%" />
+</p>
 
-- [ausie-retail-reporting](https://github.com/lehuukimlam/ausie-retail-reporting): retail reporting pipeline with dbt, DuckDB, and Power BI, built for a real shop.
-- [btc_analytics](https://github.com/lehuukimlam/btc_analytics): local ELT pipeline for BTC market data, from Binance into DuckDB and Power BI.
-- [databricks_bank_churn](https://github.com/lehuukimlam/databricks_bank_churn): bank churn lakehouse on Databricks, from ingestion through Bronze, Silver, and Gold.
+<img src="assets/projects.png" alt="03 Projects" width="100%" />
 
-## Tools
+<p align="center">
+  <a href="https://github.com/lehuukimlam/ausie-retail-reporting"><img src="assets/project-retail.png" alt="Aussie Retail Reporting" width="32%" /></a>
+  <a href="https://github.com/lehuukimlam/btc_analytics"><img src="assets/project-btc.png" alt="BTC Market Movement Analytics" width="32%" /></a>
+  <a href="https://github.com/lehuukimlam/databricks_bank_churn"><img src="assets/project-bank.png" alt="Databricks Bank Churn" width="32%" /></a>
+</p>
 
-- SQL, dbt, DuckDB, BigQuery, Databricks
-- Power BI, Looker, Metabase
-- Python, Git, GitHub Actions
+<img src="assets/tech.png" alt="04 Tech stack" width="100%" />
+
+<p align="center">
+  <img src="assets/tech-stack.png" alt="Tech stack: SQL, dbt, DuckDB, BigQuery, Databricks, Power BI, Looker, Metabase, Python, Git, GitHub Actions" width="100%" />
+</p>
+
+<img src="assets/stats.png" alt="05 Stats" width="100%" />
+
+<p align="center">
+  <img src="assets/stats-panel.png" alt="3D contributions calendar beside GitHub stats and most used languages" width="100%" />
+</p>
